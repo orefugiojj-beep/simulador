@@ -1,0 +1,16 @@
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+#porta{min-height:100dvh;margin:0;padding:max(48px,env(safe-area-inset-top)) 22px 32px;background:#ffd60a;color:#171714;font:17px/1.5 Archivo,Arial,sans-serif;display:grid;gap:20px;align-content:center;box-sizing:border-box}
+#porta[hidden],#porta [hidden]{display:none}
+body{margin:0}
+#porta>*{max-width:420px;width:100%;margin:0 auto}
+#porta h1{font-size:44px;line-height:1;font-stretch:88%;font-weight:800}
+#porta form{display:grid;gap:10px}
+#porta label{font-weight:650}
+#porta input,#porta button{font:inherit;box-sizing:border-box;width:100%;min-height:56px;border-radius:8px;border:2px solid #171714;padding:10px 14px}
+#porta input{background:#fff;color:#171714;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+#porta button{background:#171714;color:#ffd60a;font-weight:700;font-size:18px}
+#porta button:disabled{opacity:.6}
+#porta :focus-visible{outline:3px solid #0a5a8c;outline-offset:2px}
+#porta #m{margin:0;min-height:1.5em;font-weight:650}
+#porta #rede{font-size:15px}
+#fechar-app{display:block;margin:0 auto 32px;background:none;border:0;text-decoration:underline;font:15px Archivo,Arial,sans-serif;color:inherit;min-height:44px}

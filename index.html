@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Simulador</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffd60a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Simulador">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="abrir.css">
+</head><body>
+<main id="porta" hidden><h1>Simulador</h1>
+<p id="instalar" hidden><b>Instala primeiro.</b> No Safari, toca em Partilhar e depois em «Adicionar ao ecrã principal». Abre a aplicação pelo ícone e escreve lá o código.</p>
+<form id="f"><label for="c">Código de acesso</label>
+<input id="c" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="20" placeholder="XXXX-XXXX-XXXX">
+<button id="b">Abrir</button><p id="m" role="alert"></p></form>
+<p id="rede" role="status"></p></main>
+<noscript>Esta aplicação precisa de JavaScript.</noscript>
+<script src="abrir.js"></script></body></html>
